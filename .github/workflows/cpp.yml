@@ -1,0 +1,17 @@
+name: C++ checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile Two Sum
+        run: g++ -std=c++17 -Wall -Wextra -pedantic two_sum.cpp -o /tmp/two_sum
+      - name: Run palindrome test cases
+        shell: pwsh
+        run: ./test_palindrome.ps1
