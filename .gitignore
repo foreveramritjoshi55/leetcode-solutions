@@ -1,2 +1,7 @@
 *.exe
 *.o
+
+# Local instructions, personal drafts, and unfinished practice
+/AGENTS.md
+/docs/profile-README.md
+/twosum.cpp
