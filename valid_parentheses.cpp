@@ -9,7 +9,7 @@ using namespace std;
 int main()
 {
     string s;
-    getline(cin, s);
+    getline(cin, s); // Read the bracket string, including an empty line.
     stack<char> st;
     bool valid = true;
 
@@ -17,6 +17,7 @@ int main()
     {
         if (ch == '(' || ch == '{' || ch == '[')
         {
+            // Save opening brackets so the most recent one is matched first.
             st.push(ch);
         }
         else
@@ -28,15 +29,17 @@ int main()
                 break;
             }
 
-            char opening = st.top();
+            char opening = st.top(); // Most recent unmatched opening bracket.
             if ((ch == ')' && opening == '(') ||
                 (ch == '}' && opening == '{') ||
                 (ch == ']' && opening == '['))
             {
+                // This pair matched, so remove its opening bracket.
                 st.pop();
             }
             else
             {
+                // A wrong pair makes the whole string invalid; stop checking.
                 valid = false;
                 break;
             }
