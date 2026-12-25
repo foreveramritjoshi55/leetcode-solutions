@@ -2,6 +2,8 @@
 
 My C++ problem-solving practice for internship interviews.
 
+These solutions document my current approaches, including their limitations. Improvements will be added as I learn and can explain them.
+
 | Program | Approach | Time | Extra space |
 | --- | --- | --- | --- |
 | [Two Sum](two_sum.cpp) | Check each pair | O(n²) | O(n), including the vector copy |
@@ -35,3 +37,17 @@ Run the palindrome tests with PowerShell:
 ```powershell
 ./test_palindrome.ps1
 ```
+
+## Demonstration
+
+See the [sample inputs and outputs](DEMO.md) for the current console programs.
+
+## Automated checks
+
+The repository includes a GitHub Actions workflow that compiles Two Sum and runs the palindrome test script on pushes and pull requests. The bracket tests currently run separately using the command above.
+
+## Next learning goals
+
+- Learn a hash-map approach to Two Sum and compare its time and space costs with the current pair search.
+- Handle integer overflow safely in digit-reversal exercises.
+- Explain each algorithm, its edge cases, and why its complexity follows from the implementation.
