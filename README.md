@@ -22,6 +22,12 @@ Two Sum currently uses target 100 (no match). Target 22 matches 7 and 15.
 
 Valid Parentheses reads one line containing only `()[]{}` and prints `Valid` or `Invalid`. An empty line is valid. Examples: `({[]})` and `()[]{}` are valid; `({[})`, `)`, and `((` are invalid.
 
+Run the 10 bracket-checking tests with PowerShell:
+
+```powershell
+./test_valid_parentheses.ps1
+```
+
 Palindrome examples: 121, 0, and 1221 are palindromes; 123, -121, and 10 are not. Input and its reverse must fit in an int.
 
 Run the palindrome tests with PowerShell:

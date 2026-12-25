@@ -9,6 +9,7 @@ using namespace std;
 int main()
 {
     string s;
+    cout << "Enter string: ";
     getline(cin, s); // Read the bracket string, including an empty line.
     stack<char> st;
     bool valid = true;
@@ -48,9 +49,13 @@ int main()
 
     // Every opening bracket must also have been closed.
     if (!valid || !st.empty())
+    {
         cout << "Invalid" << endl;
+    }
     else
+    {
         cout << "Valid" << endl;
+    }
 
     return 0;
 }
