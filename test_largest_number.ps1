@@ -38,3 +38,6 @@ try {
 finally {
     if (Test-Path -LiteralPath $testExe) { Remove-Item -LiteralPath $testExe }
 }
+
+# Expected program failures must not become the test script's exit code in CI.
+exit 0

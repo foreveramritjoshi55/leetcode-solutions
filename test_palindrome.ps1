@@ -39,3 +39,6 @@ try {
 finally {
     if (Test-Path -LiteralPath $testExe) { Remove-Item -LiteralPath $testExe }
 }
+
+# The final invalid-input case intentionally returns 1; the test suite succeeded.
+exit 0
