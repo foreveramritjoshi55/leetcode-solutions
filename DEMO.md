@@ -35,4 +35,18 @@ Enter `([)]`:
 Enter string: Invalid
 ```
 
+## Largest Number
+
+Enter size `5`, then numbers `3 8 2 8 1`:
+
+```text
+Enter size: Enter numbers: Largest number in an array is 8 at index 1
+```
+
+Enter size `0`:
+
+```text
+Enter size: Size must be positive
+```
+
 Input characters are not echoed in these redirected-output excerpts.

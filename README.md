@@ -2,6 +2,8 @@
 
 My C++ problem-solving practice for internship interviews.
 
+[![C++ checks](https://github.com/foreveramritjoshi55/leetcode-solutions/actions/workflows/cpp.yml/badge.svg)](https://github.com/foreveramritjoshi55/leetcode-solutions/actions/workflows/cpp.yml)
+
 These solutions document my current approaches, including their limitations. Improvements will be added as I learn and can explain them.
 
 | Program | Approach | Time | Extra space |
@@ -32,7 +34,7 @@ Run the 10 bracket-checking tests with PowerShell:
 ./test_valid_parentheses.ps1
 ```
 
-Palindrome examples: 121, 0, and 1221 are palindromes; 123, -121, and 10 are not. Input and its reverse must fit in an int.
+Palindrome examples: 121, 0, and 1221 are palindromes; 123, -121, and 10 are not. Input must fit in a 32-bit int; the reverse uses `long long` to avoid overflow. Invalid or missing integer input is rejected with exit code 1.
 
 Run the palindrome tests with PowerShell:
 
@@ -56,10 +58,19 @@ See the [sample inputs and outputs](DEMO.md) for the current console programs.
 
 ## Automated checks
 
-The repository includes a GitHub Actions workflow that compiles Two Sum and runs the palindrome test script on pushes and pull requests. The bracket tests currently run separately using the command above.
+GitHub Actions compiles and tests all four programs on pushes and pull requests. Each test script builds a temporary executable and removes it afterward. Use PowerShell with `g++` on your PATH:
+
+```powershell
+./test_two_sum.ps1
+./test_palindrome.ps1
+./test_valid_parentheses.ps1
+./test_largest_number.ps1
+```
+
+The tests cover matching and missing pairs, repeated values, negative numbers, bracket mismatches, empty inputs, invalid numeric inputs, and integer boundaries. Two Sum prints every matching pair of positions as values, so repeated values can produce repeated output lines.
 
 ## Next learning goals
 
 - Learn a hash-map approach to Two Sum and compare its time and space costs with the current pair search.
-- Handle integer overflow safely in digit-reversal exercises.
+- Practice recognizing integer overflow and choosing safe types for intermediate calculations.
 - Explain each algorithm, its edge cases, and why its complexity follows from the implementation.

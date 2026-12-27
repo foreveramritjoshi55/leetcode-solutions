@@ -1,14 +1,19 @@
 #include <iostream>
 using namespace std;
 
+// Time: O(d) for d digits. Extra space: O(1).
 int main()
 {
     int n;
     cout << "Enter number: ";
-    cin >> n; // input number
+    if (!(cin >> n))
+    {
+        cout << "Invalid input" << endl;
+        return 1;
+    }
 
     int temp = n; // copy of the number
-    int rev = 0;  // reversed number
+    long long rev = 0; // Holds the reverse of any 32-bit int without overflow.
 
     while (temp > 0) // loop until temp is 0
     {

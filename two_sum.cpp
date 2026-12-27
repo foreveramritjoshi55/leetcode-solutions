@@ -3,6 +3,7 @@
 using namespace std;
 
 // Print each pair of numbers whose sum equals the target.
+// Time: O(n^2). Extra space: O(n), including the vector copy.
 void twoSum(vector<int> nums, int target)
 {
     int size = nums.size();
@@ -13,7 +14,8 @@ void twoSum(vector<int> nums, int target)
         // Start after i so each pair is checked once.
         for (int j = i + 1; j < size; j++)
         {
-            if (nums[i] + nums[j] == target)
+            // Widen before addition so two 32-bit ints cannot overflow.
+            if (static_cast<long long>(nums[i]) + nums[j] == target)
             {
                 // Print the values at positions i and j.
                 cout << "The two numbers are: " << nums[i] << " and " << nums[j] << endl;

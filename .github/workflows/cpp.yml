@@ -10,8 +10,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Compile Two Sum
-        run: g++ -std=c++17 -Wall -Wextra -pedantic two_sum.cpp -o /tmp/two_sum
+      - name: Run Two Sum test cases
+        shell: pwsh
+        run: ./test_two_sum.ps1
       - name: Run palindrome test cases
         shell: pwsh
         run: ./test_palindrome.ps1
+      - name: Run bracket test cases
+        shell: pwsh
+        run: ./test_valid_parentheses.ps1
+      - name: Run largest-number test cases
+        shell: pwsh
+        run: ./test_largest_number.ps1
