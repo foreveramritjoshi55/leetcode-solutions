@@ -1,15 +1,39 @@
 #include <iostream>
+#include <vector>
 using namespace std;
 
+// Time: O(n). Space: O(n) for the input vector, O(1) for the search.
 int main()
 {
-    int array[] = {33, 11, 66, 87, 90, 22, 33};  // read array
-    int size = sizeof(array) / sizeof(array[0]); // get size
-    int largest = array[0];                      // init largest
-    int largestIndex = 0;                        // index of largest
+    vector<int> array;
+    int size;
+    cout << "Enter size: ";
+    if (!(cin >> size))
+    {
+        cout << "Invalid input" << endl;
+        return 1;
+    }
+    if (size <= 0)
+    {
+        cout << "Size must be positive" << endl;
+        return 0;
+    }
+    cout << "Enter numbers: ";
     for (int i = 0; i < size; i++)
     {
-        if (array[i] > largest) // check for new largest
+        int number;
+        if (!(cin >> number))
+        {
+            cout << "Invalid input" << endl;
+            return 1;
+        }
+        array.push_back(number);
+    }
+    int largest = array[0]; // Positive size guarantees at least one element.
+    int largestIndex = 0;
+    for (int i = 1; i < size; i++)
+    {
+        if (array[i] > largest) // Keep the first index when maximums repeat.
         {
             largest = array[i]; // update largest
             largestIndex = i;   // update index

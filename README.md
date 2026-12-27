@@ -7,6 +7,7 @@ My C++ problem-solving practice for internship interviews.
 | [Two Sum](two_sum.cpp) | Check each pair | O(n²) | O(n), including the vector copy |
 | [Palindrome Number](Palindrome_Ncheck.cpp) | Reverse the digits | O(d), where d is the number of digits | O(1) |
 | [Valid Parentheses](valid_parentheses.cpp) | Stack of opening brackets | O(n) | O(n) |
+| [Largest Number](2ndlargestN.cpp) | Scan a vector, keeping the first maximum's index | O(n) | O(n) for the input vector; O(1) for the search |
 
 These are console programs. Two Sum prints matching values rather than indices.
 
@@ -16,6 +17,7 @@ Compile with g++:
 g++ -std=c++17 -Wall -Wextra two_sum.cpp -o two_sum
 g++ -std=c++17 -Wall -Wextra Palindrome_Ncheck.cpp -o palindrome
 g++ -std=c++17 -Wall -Wextra valid_parentheses.cpp -o valid_parentheses
+g++ -std=c++17 -Wall -Wextra 2ndlargestN.cpp -o largest_number
 ```
 
 Two Sum currently uses target 100 (no match). Target 22 matches 7 and 15.
@@ -34,4 +36,14 @@ Run the palindrome tests with PowerShell:
 
 ```powershell
 ./test_palindrome.ps1
+```
+
+Largest Number reads a positive size followed by that many integers, then prints the largest value and its zero-based index. Despite its filename, `2ndlargestN.cpp` finds the largest value, not the second largest. Repeated maximums keep the first index. Nonpositive sizes are rejected; invalid or incomplete integer input prints `Invalid input` and exits with code 1.
+
+Examples: `3 8 2 8 1` gives 8 at index 1; `-9 -2 -7 -5` gives -2 at index 1; a single value `42` gives 42 at index 0.
+
+Run the largest-number tests with PowerShell:
+
+```powershell
+./test_largest_number.ps1
 ```
