@@ -22,3 +22,6 @@ jobs:
       - name: Run largest-number test cases
         shell: pwsh
         run: ./test_largest_number.ps1
+      - name: Run smallest-number test cases
+        shell: pwsh
+        run: ./test_smallest_number.ps1

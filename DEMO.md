@@ -49,4 +49,18 @@ Enter size `0`:
 Enter size: Size must be positive
 ```
 
+## Smallest Number
+
+Enter size `5`, then numbers `3 8 2 8 1`:
+
+```text
+Enter the size of an array :Enter the elements of an array :Smallest is 1
+```
+
+Enter size `0`:
+
+```text
+Enter the size of an array :Invalid size
+```
+
 Input characters are not echoed in these redirected-output excerpts.
