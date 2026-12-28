@@ -12,7 +12,7 @@ These solutions document my current approaches, including their limitations. Imp
 | [Palindrome Number](Palindrome_Ncheck.cpp) | Reverse the digits | O(d), where d is the number of digits | O(1) |
 | [Valid Parentheses](valid_parentheses.cpp) | Stack of opening brackets | O(n) | O(n) |
 | [Largest Number](2ndlargestN.cpp) | Scan a vector, keeping the first maximum's index | O(n) | O(n) for the input vector; O(1) for the search |
-| [Smallest Number](SmallestN.cpp) | Scan a vector, keeping the minimum value | O(n) | O(n) for the input vector; O(1) for the search |
+| [Smallest Number](SmallestN.cpp) | Scan a vector, keeping the first minimum's index | O(n) | O(n) for the input vector; O(1) for the search |
 
 These are console programs. Two Sum prints matching values rather than indices.
 
@@ -54,9 +54,9 @@ Run the largest-number tests with PowerShell:
 ./test_largest_number.ps1
 ```
 
-Smallest Number reads a positive size followed by that many integers and prints the minimum value. It resizes the vector before filling its elements by index. Nonpositive sizes print `Invalid size`; invalid or incomplete integer input prints `Invalid input` and exits with code 1.
+Smallest Number reads a positive size followed by that many integers and prints the minimum value and its zero-based index. Repeated minimums keep the first index. It resizes the vector before filling its elements by index. Nonpositive sizes print `Invalid size`; invalid or incomplete integer input prints `Invalid input` and exits with code 1.
 
-Examples: size `5` with `3 8 2 8 1` gives `Smallest is 1`; size `4` with `-9 -2 -7 -5` gives `Smallest is -9`; size `1` with `42` gives `Smallest is 42`.
+Examples: size `5` with `3 8 2 8 1` gives `Smallest is 1 at index 4`; size `4` with `-9 -2 -7 -5` gives `Smallest is -9 at index 0`; size `1` with `42` gives `Smallest is 42 at index 0`.
 
 Run its tests with `./test_smallest_number.ps1` in PowerShell.
 

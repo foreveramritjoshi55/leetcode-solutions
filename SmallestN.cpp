@@ -29,11 +29,15 @@ int main()
         }
     }
     int smallest = arr[0]; // Positive size guarantees a first element.
+    int smallestIndex = 0;
     for (int i = 1; i < size; i++)   // check each element
     {
-        if (arr[i] < smallest)   // update smallest
+        if (arr[i] < smallest) // Keep the first index when minimums repeat.
+        {
             smallest = arr[i];
+            smallestIndex = i;
+        }
     }
-    cout << "Smallest is " << smallest << endl;
+    cout << "Smallest is " << smallest << " at index " << smallestIndex << endl;
     return 0;
 }

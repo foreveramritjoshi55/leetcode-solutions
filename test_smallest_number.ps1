@@ -6,13 +6,14 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Compilation failed.' }
 
     $cases = @(
-        @{ Input = "5`n3 8 2 8 1"; Expected = 'Smallest is 1'; Code = 0; Elements = $true }
-        @{ Input = "1`n42"; Expected = 'Smallest is 42'; Code = 0; Elements = $true }
-        @{ Input = "4`n-9 -2 -7 -5"; Expected = 'Smallest is -9'; Code = 0; Elements = $true }
-        @{ Input = "4`n6 6 6 6"; Expected = 'Smallest is 6'; Code = 0; Elements = $true }
-        @{ Input = "4`n1 3 2 9"; Expected = 'Smallest is 1'; Code = 0; Elements = $true }
-        @{ Input = "3`n0 2 1"; Expected = 'Smallest is 0'; Code = 0; Elements = $true }
-        @{ Input = "2`n2147483647 -2147483648"; Expected = 'Smallest is -2147483648'; Code = 0; Elements = $true }
+        @{ Input = "5`n8 2 7 2 9"; Expected = 'Smallest is 2 at index 1'; Code = 0; Elements = $true }
+        @{ Input = "5`n3 8 2 8 1"; Expected = 'Smallest is 1 at index 4'; Code = 0; Elements = $true }
+        @{ Input = "1`n42"; Expected = 'Smallest is 42 at index 0'; Code = 0; Elements = $true }
+        @{ Input = "4`n-9 -2 -7 -5"; Expected = 'Smallest is -9 at index 0'; Code = 0; Elements = $true }
+        @{ Input = "4`n6 6 6 6"; Expected = 'Smallest is 6 at index 0'; Code = 0; Elements = $true }
+        @{ Input = "4`n1 3 2 9"; Expected = 'Smallest is 1 at index 0'; Code = 0; Elements = $true }
+        @{ Input = "3`n0 2 1"; Expected = 'Smallest is 0 at index 0'; Code = 0; Elements = $true }
+        @{ Input = "2`n2147483647 -2147483648"; Expected = 'Smallest is -2147483648 at index 1'; Code = 0; Elements = $true }
         @{ Input = '0'; Expected = 'Invalid size'; Code = 0 }
         @{ Input = '-3'; Expected = 'Invalid size'; Code = 0 }
         @{ Input = ''; Expected = 'Invalid input'; Code = 1 }

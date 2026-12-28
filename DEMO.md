@@ -54,7 +54,7 @@ Enter size: Size must be positive
 Enter size `5`, then numbers `3 8 2 8 1`:
 
 ```text
-Enter the size of an array :Enter the elements of an array :Smallest is 1
+Enter the size of an array :Enter the elements of an array :Smallest is 1 at index 4
 ```
 
 Enter size `0`:
